@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== Header Section ===== -->
+  <header>
+    <div class="logo">🌍 Travel Explorer</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Destinations</a></li>
+        <li><a href="#">Favorites</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Search Section ===== -->
+  <section class="search-section">
+    <h2>Plan Your Trip</h2>
+    <p>Enter your source and destination to explore travel routes, images, weather, hotels, attractions, and restaurants.</p>
+
+    <input type="text" id="source-input" placeholder="Enter Source (e.g., Haveri)">
+    <input type="text" id="destination-input" placeholder="Enter Destination (e.g., Bangalore)">
+    <button id="search-btn">Search</button>
+  </section>
+
+  <!-- ===== Destination Section ===== -->
+  <main>
+    <h2>Explore Destination</h2>
+    <div class="destination-grid" id="destinationGrid">
+      <!-- Destination images dynamically loaded here -->
+    </div>
+  </main>
+
+  <!-- ===== Hotels Section ===== -->
+  <section>
+    <h2>Hotels</h2>
+    <div class="destination-grid" id="hotelsGrid">
+      <!-- Hotel images dynamically loaded here -->
+    </div>
+  </section>
+
+  <!-- ===== Attractions Section ===== -->
+  <section>
+    <h2>Attractions</h2>
+    <div class="destination-grid" id="attractionsGrid">
+      <!-- Attraction images dynamically loaded here -->
+    </div>
+  </section>
+
+  <!-- ===== Restaurants Section ===== -->
+  <section>
+    <h2>Restaurants</h2>
+    <div class="destination-grid" id="restaurantsGrid">
+      <!-- Restaurant images dynamically loaded here -->
+    </div>
+  </section>
+
+  <!-- ===== Filter & Sort Section ===== -->
+  <section class="filter-sort-section">
+    <div class="filters">
+      <label for="filterType">Filter by Type:</label>
+      <select id="filterType">
+        <option value="all">All</option>
+        <option value="Bus">Bus</option>
+        <option value="Train">Train</option>
+        <option value="Flight">Flight</option>
+        <option value="Cab">Cab</option>
+      </select>
+    </div>
+
+    <div class="sorting">
+      <label for="sortBy">Sort by:</label>
+      <select id="sortBy">
+        <option value="default">Default</option>
+        <option value="costLowHigh">Cost: Low to High</option>
+        <option value="costHighLow">Cost: High to Low</option>
+        <option value="departureEarly">Departure: Earliest</option>
+        <option value="departureLate">Departure: Latest</option>
+      </select>
+    </div>
+  </section>
+
+  <!-- ===== Travel Options Section ===== -->
+  <section class="travel-section">
+    <h2>Travel Options</h2>
+    <div id="travelOptions" class="travel-grid">
+      <!-- Travel cards dynamically generated here -->
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>&copy; 2025 Travel Explorer. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
